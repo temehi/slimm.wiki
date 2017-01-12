@@ -1,5 +1,3 @@
-## Build from the source 
-
 In order to build slimm from its source code you need:
 
   * `cmake(v3.0 or higher)`
