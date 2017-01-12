@@ -1,9 +1,9 @@
 [Home](home)
 
-FAQ
+[FAQ](FAQ)
 
-Executables
+[Executables](Executables)
 
-Getting slimm databases
+[Getting slimm databases](Getting-slimm-databases)
 
 [Build from source](Build-from-source)
