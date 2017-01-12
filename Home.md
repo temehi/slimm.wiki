@@ -13,17 +13,7 @@ VERSION
 You have two options for getting slimm installed on your computer:
 
 1. download binaries appropriate to your OS
-1. Build from the source
-   * to build slimm from you need `cmake(v3.0 or higher)`, `gcc (v4.9.1 or higher)` (an equally up-to-date version clang should also work but is not tested)
-   * use the following set of commands to download and compile slimm from source code
-```
-    git clone git@github.com:seqan/slimm.git slimm-src
-    mkdir slimm-build
-    cd slimm-build
-    cmake ../slimm-src
-    make
-```
-if you want to build a portable exectable you can use `-DSLIMM_NATIVE_BUILD=OFF` and `-DSLIMM_STATIC_BUILD=ON` cmake flags.
+
 
 In order to run SLIMM you need the following files which are made available at http://ftp.mi.fu-berlin.de/pub/dadi/slimm/.
 
