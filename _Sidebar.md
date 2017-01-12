@@ -6,4 +6,4 @@ Executables
 
 Getting slimm databases
 
-[Building from source](Build-from-source)
+[Build from source](Build-from-source)
