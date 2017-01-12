@@ -8,7 +8,7 @@ You have two options for getting slimm installed on your computer:
 
 1. download [binaries](https://github.com/seqan/slimm/releases/latest) appropriate to your OS
 1. Build from the source
-   Detailed instructions on how to build from the source can be found [here](build_from_source) 
+   Detailed instructions on how to build from the source can be found [here](Build_from_source) 
 
 ### Getting SLIMM Database
 
