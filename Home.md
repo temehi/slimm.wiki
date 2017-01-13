@@ -27,6 +27,8 @@ Read the following to get more insight about how to use the SLIMM.
 
 [Build from source](Build-from-source)
 
+[Preparing a custom database](Preparing-a-custom-database)
+
 [Example using yara-mapper](Example-yara-mapper)
 
 [Example using Bowtie2](Example-Bowtie2)
