@@ -1,4 +1,3 @@
-### Getting SLIMM Database
 
 In order to run SLIMM you need the following files which are made available at http://ftp.mi.fu-berlin.de/pub/dadi/slimm/.
 
