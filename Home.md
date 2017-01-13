@@ -10,7 +10,7 @@ In order to successfully run **SLIMM** follow the following steps: More hands-on
 
 1. After doing the necessary quality control on your metagenomic sequences map them to the (indexed) reference genomes. Configure your read mapper to output secondary alignments. For example, you can use `--strata-rate 1` for yara-mapper and `-k 30` for bowtie2.
 
-1. Download SLIMM databases from [here](ftp.mi.fu-berlin.de/pub/dadi/slimm/). Make sure the size of the SLIMM database (5K or 13K) matches the size of the reference genomes you downloaded.
+1. Download SLIMM databases from [here](http://ftp.mi.fu-berlin.de/pub/dadi/slimm/). Make sure the size of the SLIMM database (5K or 13K) matches the size of the reference genomes you downloaded.
 
 1. Now you can run SLIMM on the SAM/BAM file you obtained from step 2. For example, 
 
