@@ -23,8 +23,6 @@ Read the following to get more insight about how to use the SLIMM.
 
 [FAQ](FAQ)
 
-[Getting SLIMM databases](Getting-slimm-databases)
-
 [Download Binaries](https://github.com/seqan/slimm/releases/latest)
 
 [Build from source](Build-from-source)
