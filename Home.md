@@ -4,7 +4,7 @@
 
 To obtain SLIMM you can either [Download Binaries](https://github.com/seqan/slimm/releases/latest) or [Build from source](Build-from-source).
 
-In order to successfully run **SLIMM** follow the following steps:
+In order to successfully run **SLIMM** follow the following steps: More hands-on tutorials are provided based on yara-mapper ([here](Example-yara-mapper)) and bowtie2 ([here](Example-bowtie2) )
 
 1. Download already [indexed reference genomes](ftp.mi.fu-berlin.de/pub/dadi/slimm/) for Bacteria and Archaea groups. _(Indexed reference genomes of Bacteria and Archaea groups are provided for Yara and Bowtie2 read mappers.)_ If you want to use your own custom database follow the instructions provided [here](Preparing-a-custom-database).
 
