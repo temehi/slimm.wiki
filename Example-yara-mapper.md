@@ -5,12 +5,12 @@
         wget https://github.com/seqan/slimm/releases/download/v0.2/slimm-0.2-Mac-x86_64.zip
         unzip slimm-0.2-Mac-x86_64.zip
     
-1. Download and extract the 5K version yara index (AB_5K_indexed_ref_genomes_yara.zip) from [here](ftp.mi.fu-berlin.de/pub/dadi/slimm/). This yara index contains reference genome database of 4538 complete bacterial and archaeal genomes that spans around 2500 different species. For example,  
+1. Download and extract the 5K version yara index (AB_5K_indexed_ref_genomes_yara.zip) from [here](http://ftp.mi.fu-berlin.de/pub/dadi/slimm/). This yara index contains reference genome database of 4538 complete bacterial and archaeal genomes that spans around 2500 different species. For example,  
 
         wget http://ftp.mi.fu-berlin.de/pub/dadi/slimm/AB_5K_indexed_ref_genomes_yara.zip
         unzip AB_5K_indexed_ref_genomes_yara.zip 
 
-1. Download and extract the 5K version of SLIMM database (slimmDB_5K.zip) from [here](ftp.mi.fu-berlin.de/pub/dadi/slimm/). For example, 
+1. Download and extract the 5K version of SLIMM database (slimmDB_5K.zip) from [here](http://ftp.mi.fu-berlin.de/pub/dadi/slimm/). For example, 
 
         wget http://ftp.mi.fu-berlin.de/pub/dadi/slimm/slimmDB_5K.zip
         unzip slimmDB_5K.zip
